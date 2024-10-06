@@ -1,5 +1,5 @@
 ## ruční vkládání dat
-Základním místem pro ruční zadávání nových dat je *Data Entry*. Pro hromadné importy viz [samostatný návod](imports).
+Základním místem pro ruční zadávání nových dat je *Data Entry*. Pro hromadné importy viz [samostatný návod](Hromadné importy dat).
 
 * S6 je nabídka objektů které jde vkládat pevná a omezená. 
 * S7 -> Data Entry -> 🖉 umožní vybrat si zda chci používat objekty z S6 nebo užít -> *custom settings* -> Apply. V pravém poli si dohledám objekty které chci vkládat, vyberu, a prohazovací šipkou <> mezi oběma seznamy si přidám/uberu ty které chci. Vlevo od levého seznamu mám i vertikální prohazovačku pro úpravu pořadí v menu.
