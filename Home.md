@@ -2,3 +2,5 @@ Zápis **S7: Trees -> 🖉 -> TTD | Tree Def Items** znamená jdi do Specify 7 (
 
 * [[vkládání dat o exemplářích|Vkládání dat]]
 * [[stromové číselníky|Správa stromových číselníků]]
+
+* [[instalace|instalace]]
