@@ -12,7 +12,7 @@ docker compose up -d mysql phpmyadmin
 
 potom SP_Wizard_64 - vytvoří primární strukturu databáze
 - IT user name - tím myslí db usera s širokými právy = root/root
-- Master user = administrátor specify = petr/123456789
+- Master user = db user který bude aplikace používat pro přístup k db = petr/123456789 - ale wizard mu dá práva loginu jen z localhost, je potřeba změnit na %
 - User Login Info = asi první uživatel = user/123456789
 
 a finále přidáme i S7 v kontejneru
